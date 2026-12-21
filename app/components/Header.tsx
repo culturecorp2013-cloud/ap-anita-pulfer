@@ -27,7 +27,7 @@ export function Header({
   return (
     <header className="header">
       <NavLink prefetch="intent" to="/" style={activeLinkStyle} end>
-        <strong>{shop.name}</strong>
+        <img   src="/Label_AP.svg"   alt="AP – Anita Pulfer"   style={{width: '150px', height: 'auto', display: 'block'}} />
       </NavLink>
       <HeaderMenu
         menu={menu}
